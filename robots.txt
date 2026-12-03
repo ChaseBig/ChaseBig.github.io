@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chasebig.github.io/shift-legal/sitemap.xml
